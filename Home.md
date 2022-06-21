@@ -1,7 +1,7 @@
 # Welcome to the pigil wiki!
 
-- [Setting up Discord Notifications](Setting-up-Discord-notification-channel.md)
-- [Setting up Gmail Notifications](Setting-up-Gmail-Channel.md)
+- [Setting up Discord Notifications](https://github.com/DarthBenro008/pigil/wiki/Setting-up-Discord-notification-channel)
+- [Setting up Gmail Notifications](https://github.com/DarthBenro008/pigil/wiki/Setting-up-Gmail-Channel)
 
 ### Pigil Commands
 
